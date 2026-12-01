@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="SPMTestSuite" parallel="classes" thread-count="2">
+	<listeners>
+		<listener class-name="com.spmproject.listners.TestListener"></listener>
+	</listeners>
+
+	<test name="SPMTest1">
+		<classes>
+			<!--			<class name="com.spmproject.test.LoginPageTest" />-->
+			<class name="com.spmproject.test.LoginPageTest" />
+		</classes>
+	</test>
+
+</suite>

@@ -1,0 +1,92 @@
+# ==============================
+# Java compiled files
+# ==============================
+*.class
+*.jar
+*.war
+*.ear
+
+# ==============================
+# Maven
+# ==============================
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+release.properties
+
+# ==============================
+# Eclipse IDE
+# ==============================
+.classpath
+.project
+.settings/
+.factorypath
+.apt_generated/
+
+# ==============================
+# IntelliJ IDEA
+# ==============================
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# ==============================
+# VS Code
+# ==============================
+.vscode/
+
+# ==============================
+# TestNG reports
+# ==============================
+test-output/
+surefire-reports/
+
+# ==============================
+# Extent Reports
+# ==============================
+src/test/resources/ExtentReport/*
+!src/test/resources/ExtentReport/.gitkeep
+
+# ==============================
+# Selenium screenshots
+# ==============================
+src/test/resources/ScreenShots/
+**/ScreenShots/
+screenshots/
+Screenshots/
+
+# ==============================
+# Logs
+# ==============================
+*.log
+logs/
+*.log.*
+
+# ==============================
+# Temporary files
+# ==============================
+*.tmp
+*.bak
+*.swp
+*~
+.DS_Store
+Thumbs.db
+
+# ==============================
+# Local configuration / secrets
+# ==============================
+.env
+.env.*
+*.local.properties
+config-local.properties
+
+# ==============================
+# OS files
+# ==============================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
