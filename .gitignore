@@ -46,14 +46,14 @@ surefire-reports/
 # ==============================
 # Extent Reports
 # ==============================
+src/test/resources/ExtentReport/*
 !src/test/resources/ExtentReport/.gitkeep
 
 # ==============================
 # Selenium screenshots
-# =============================
-**/ScreenShots/
-screenshots/
-Screenshots/
+# ==============================
+src/test/resources/ScreenShots/*
+!src/test/resources/ScreenShots/.gitkeep
 
 # ==============================
 # Logs
